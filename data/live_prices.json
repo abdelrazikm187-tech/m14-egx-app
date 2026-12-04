@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-03T09:35:49.078985",
+  "last_update": "2026-12-04T06:59:48.487019",
   "source": "M14 Motor - TradingView Close + 5min Live",
   "count": 13,
   "prices": [
@@ -10,7 +10,7 @@
       "change_pct": -0.57,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:45.795098",
+      "last_update": "2026-12-04T06:59:45.267522",
       "source": "EGX - Candle Close"
     },
     {
@@ -20,7 +20,7 @@
       "change_pct": 0.11,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:45.974221",
+      "last_update": "2026-12-04T06:59:45.426967",
       "source": "EGX - Candle Close"
     },
     {
@@ -30,7 +30,7 @@
       "change_pct": 0.0,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:46.166533",
+      "last_update": "2026-12-04T06:59:45.583534",
       "source": "EGX - Candle Close"
     },
     {
@@ -40,7 +40,7 @@
       "change_pct": -0.71,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:46.321403",
+      "last_update": "2026-12-04T06:59:45.730169",
       "source": "EGX - Candle Close"
     },
     {
@@ -50,7 +50,7 @@
       "change_pct": -1.61,
       "m14_score": 65,
       "status": "WAIT",
-      "last_update": "2026-12-03T09:35:46.486477",
+      "last_update": "2026-12-04T06:59:45.868506",
       "source": "EGX - Candle Close"
     },
     {
@@ -60,7 +60,7 @@
       "change_pct": -1.18,
       "m14_score": 65,
       "status": "WAIT",
-      "last_update": "2026-12-03T09:35:46.667962",
+      "last_update": "2026-12-04T06:59:46.029429",
       "source": "EGX - Candle Close"
     },
     {
@@ -70,7 +70,7 @@
       "change_pct": 0.48,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:46.846320",
+      "last_update": "2026-12-04T06:59:46.174455",
       "source": "EGX - Candle Close"
     },
     {
@@ -80,7 +80,7 @@
       "change_pct": -3.41,
       "m14_score": 30,
       "status": "BLOCK",
-      "last_update": "2026-12-03T09:35:46.991248",
+      "last_update": "2026-12-04T06:59:46.302045",
       "source": "EGX - Candle Close"
     },
     {
@@ -90,7 +90,7 @@
       "change_pct": -1.49,
       "m14_score": 65,
       "status": "WAIT",
-      "last_update": "2026-12-03T09:35:47.135805",
+      "last_update": "2026-12-04T06:59:46.461079",
       "source": "EGX - Candle Close"
     },
     {
@@ -100,7 +100,7 @@
       "change_pct": -0.12,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:47.308342",
+      "last_update": "2026-12-04T06:59:46.666228",
       "source": "EGX - Candle Close"
     },
     {
@@ -110,7 +110,7 @@
       "change_pct": 0.0,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:48.095375",
+      "last_update": "2026-12-04T06:59:47.607738",
       "source": "EGX - Candle Close"
     },
     {
@@ -120,7 +120,7 @@
       "change_pct": 1.27,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:48.246645",
+      "last_update": "2026-12-04T06:59:47.758162",
       "source": "EGX - Candle Close"
     },
     {
@@ -130,7 +130,7 @@
       "change_pct": 1.66,
       "m14_score": 90,
       "status": "BUY",
-      "last_update": "2026-12-03T09:35:48.426254",
+      "last_update": "2026-12-04T06:59:47.904882",
       "source": "EGX - Candle Close"
     }
   ]
